@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelVerse Setup Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .setup-container {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        .setup-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        .step {
+            border-left: 4px solid #667eea;
+            padding-left: 20px;
+        }
+        .step-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        .step h3 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        .step p {
+            color: #666;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .code-block {
+            background: #f5f7fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95rem;
+            overflow-x: auto;
+            margin: 10px 0;
+            color: #667eea;
+        }
+        .buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            text-align: center;
+            display: inline-block;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+        .btn-secondary {
+            background: #f5f7fa;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+        .btn-secondary:hover {
+            background: #667eea;
+            color: white;
+        }
+        .features {
+            background: #f0f4ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        .features h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        .features ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .features li {
+            color: #666;
+            padding-left: 25px;
+            position: relative;
+        }
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4caf50;
+            font-weight: bold;
+        }
+        @media (max-width: 600px) {
+            .setup-container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .buttons {
+                grid-template-columns: 1fr;
+            }
+            .features ul {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="setup-container">
+        <h1>🌍 TravelVerse</h1>
+        <p class="subtitle">Premium Travel & Tours Reservation System</p>
+
+        <div class="setup-steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Navigate to Backend Folder</h3>
+                <p>Open your terminal and go to the backend directory.</p>
+                <div class="code-block">cd backend</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Install Dependencies</h3>
+                <p>Install all required Node.js packages.</p>
+                <div class="code-block">npm install</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Start the Server</h3>
+                <p>Run the Express.js backend server.</p>
+                <div class="code-block">npm start</div>
+                <p style="font-size: 0.9rem; color: #4caf50;">✅ Server will run on http://localhost:5000</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Open the Website</h3>
+                <p><strong>Option A (Easiest):</strong> Open <code>public/index.html</code> directly in your browser</p>
+                <p style="margin-top: 10px;"><strong>Option B (Recommended):</strong> In a new terminal window, use:</p>
+                <div class="code-block">cd public<br>python -m http.server 8000</div>
+                <p style="font-size: 0.9rem; color: #4caf50;">✅ Visit http://localhost:8000</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">5</div>
+                <h3>Test Everything</h3>
+                <p>Try making a booking and check the admin panel!</p>
+                <p><strong>URLs to Visit:</strong></p>
+                <div class="code-block">
+                    Homepage: http://localhost:8000<br>
+                    Packages: http://localhost:8000/packages.html<br>
+                    Booking: http://localhost:8000/booking.html<br>
+                    Contact: http://localhost:8000/contact.html<br>
+                    Admin: http://localhost:8000/admin.html
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <h3>📦 What's Included</h3>
+            <ul>
+                <li>Homepage with Hero Section</li>
+                <li>Tour Packages Page</li>
+                <li>Complete Booking Form</li>
+                <li>Contact Page with FAQ</li>
+                <li>Admin Dashboard</li>
+                <li>Responsive Design</li>
+                <li>Beautiful Animations</li>
+                <li>Email Notifications</li>
+                <li>Backend API</li>
+                <li>Data Persistence</li>
+                <li>Real Price Calculations</li>
+                <li>Advanced Filtering</li>
+            </ul>
+        </div>
+
+        <div class="buttons">
+            <a href="index.html" class="btn btn-primary">🚀 Go to Website</a>
+            <a href="admin.html" class="btn btn-secondary">👨‍💼 Admin Panel</a>
+        </div>
+
+        <div style="margin-top: 30px; padding-top: 30px; border-top: 2px solid #e0e0e0; text-align: center; color: #999;">
+            <p>For detailed documentation, check <strong>README.md</strong> or <strong>QUICKSTART.md</strong></p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Version 1.0.0 • Production Ready ✅</p>
+        </div>
+    </div>
+</body>
+</html>

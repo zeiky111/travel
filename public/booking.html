@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip - TravelVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-globe"></i>
+                <span>TravelVerse</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="packages.html" class="nav-link">Packages</a></li>
+                <li><a href="booking.html" class="nav-link active">Book Now</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admin.html" class="nav-link admin-link">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-small">
+        <h1>Book Your Dream Trip</h1>
+        <p>Fill in the form below to reserve your perfect getaway</p>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="booking-container">
+            <div class="booking-form-wrapper">
+                <h2>Reservation Details</h2>
+                <form id="bookingForm" class="booking-form">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Personal Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name *</label>
+                                <input type="text" name="firstName" required placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name *</label>
+                                <input type="text" name="lastName" required placeholder="Doe">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone *</label>
+                                <input type="tel" name="phone" required placeholder="+1 (555) 123-4567">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trip Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-plane"></i> Trip Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Select Package *</label>
+                                <select name="package" required>
+                                    <option value="">Choose a package</option>
+                                    <option value="Paris Romantic Escape - $2,499">Paris Romantic Escape - $2,499</option>
+                                    <option value="Tokyo Modern Adventure - $3,299">Tokyo Modern Adventure - $3,299</option>
+                                    <option value="Bali Tropical Paradise - $1,899">Bali Tropical Paradise - $1,899</option>
+                                    <option value="Maldives Luxury Retreat - $4,599">Maldives Luxury Retreat - $4,599</option>
+                                    <option value="New York City Lights - $1,699">New York City Lights - $1,699</option>
+                                    <option value="Safari African Adventure - $3,899">Safari African Adventure - $3,899</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Number of Travelers *</label>
+                                <input type="number" name="travelers" required min="1" max="20" placeholder="1">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Departure Date *</label>
+                                <input type="date" name="departureDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Accommodation Type *</label>
+                                <select name="accommodation" required>
+                                    <option value="">Select accommodation</option>
+                                    <option value="Luxury 5-Star">Luxury 5-Star</option>
+                                    <option value="Premium 4-Star">Premium 4-Star</option>
+                                    <option value="Comfort 3-Star">Comfort 3-Star</option>
+                                    <option value="Budget 2-Star">Budget 2-Star</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-heart"></i> Preferences</h3>
+                        <div class="preferences">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="preferences" value="Guided Tours">
+                                <span>Guided Tours</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="preferences" value="Adventure Activities">
+                                <span>Adventure Activities</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="preferences" value="Spa & Wellness">
+                                <span>Spa & Wellness</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="preferences" value="Culinary Experiences">
+                                <span>Culinary Experiences</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="preferences" value="Photography Tours">
+                                <span>Photography Tours</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="preferences" value="Beach Relaxation">
+                                <span>Beach Relaxation</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Special Requests -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-comment"></i> Special Requests</h3>
+                        <textarea name="specialRequests" placeholder="Any special requests or dietary requirements?" rows="4"></textarea>
+                    </div>
+
+                    <!-- Payment Method -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="radio-label">
+                                <input type="radio" name="paymentMethod" value="credit-card" checked>
+                                <span>Credit Card</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="paymentMethod" value="bank-transfer">
+                                <span>Bank Transfer</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="paymentMethod" value="paypal">
+                                <span>PayPal</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="paymentMethod" value="installment">
+                                <span>Installment Plan</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Terms -->
+                    <div class="form-section">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" required>
+                            <span>I agree to the terms and conditions and privacy policy</span>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="reset-btn">Clear Form</button>
+                        <button type="submit" class="submit-btn">Complete Booking</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Booking Summary -->
+            <div class="booking-summary">
+                <h2>Booking Summary</h2>
+                <div class="summary-content">
+                    <div class="summary-item">
+                        <span>Package:</span>
+                        <strong id="summaryPackage">Not selected</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Number of Travelers:</span>
+                        <strong id="summaryTravelers">-</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Departure Date:</span>
+                        <strong id="summaryDate">Not selected</strong>
+                    </div>
+                    <div class="summary-divider"></div>
+                    <div class="summary-item total">
+                        <span>Estimated Total:</span>
+                        <strong id="summaryTotal">$0.00</strong>
+                    </div>
+                    <div class="summary-note">
+                        <p><i class="fas fa-info-circle"></i> You will receive a confirmation email with all booking details</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Booking Confirmed!</h2>
+            <p>Your reservation has been successfully submitted. A confirmation email has been sent to your inbox with all the details.</p>
+            <p class="booking-ref">Booking Reference: <strong id="bookingRef"></strong></p>
+            <button class="modal-close" onclick="closeModal()">Back to Home</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TravelVerse</h3>
+                <p>Creating unforgettable travel experiences around the world.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@travelverse.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TravelVerse. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+</html>

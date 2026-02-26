@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - TravelVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="admin-page">
+    <!-- Admin Sidebar -->
+    <aside class="admin-sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-globe"></i>
+            <span>TravelVerse Admin</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-tab="dashboard">
+                <i class="fas fa-chart-line"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="nav-item" data-tab="bookings">
+                <i class="fas fa-calendar-check"></i>
+                <span>Bookings</span>
+            </a>
+            <a href="#" class="nav-item" data-tab="contacts">
+                <i class="fas fa-envelope"></i>
+                <span>Messages</span>
+            </a>
+            <a href="#" class="nav-item" data-tab="packages">
+                <i class="fas fa-suitcase"></i>
+                <span>Packages</span>
+            </a>
+            <a href="#" class="nav-item" data-tab="reports">
+                <i class="fas fa-file-alt"></i>
+                <span>Reports</span>
+            </a>
+            <a href="index.html" class="nav-item logout">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Back to Site</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Admin Main Content -->
+    <main class="admin-main">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="header-left">
+                <button class="sidebar-toggle"><i class="fas fa-bars"></i></button>
+                <h1>Admin Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search bookings...">
+                </div>
+                <div class="admin-profile">
+                    <img src="https://via.placeholder.com/40" alt="Admin">
+                    <span>Admin User</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="admin-content">
+            <!-- Dashboard Tab -->
+            <div class="tab-content active" id="dashboard">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Total Bookings</h3>
+                            <p class="stat-number" id="totalBookings">0</p>
+                            <span class="stat-change">+8% from last month</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Total Revenue</h3>
+                            <p class="stat-number" id="totalRevenue">$0</p>
+                            <span class="stat-change">+12% from last month</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Total Customers</h3>
+                            <p class="stat-number" id="totalCustomers">0</p>
+                            <span class="stat-change">+5% from last month</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <i class="fas fa-inbox"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>New Messages</h3>
+                            <p class="stat-number" id="newMessages">0</p>
+                            <span class="stat-change">Awaiting response</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-charts">
+                    <div class="chart-card">
+                        <h3>Recent Bookings</h3>
+                        <div class="recent-bookings-list" id="recentBookingsList">
+                            <p class="empty-state">No bookings yet</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <h3>Popular Packages</h3>
+                        <div class="popular-packages-list">
+                            <div class="package-stat">
+                                <span>Paris Romantic Escape</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 85%"></div>
+                                </div>
+                                <span class="count">85 bookings</span>
+                            </div>
+                            <div class="package-stat">
+                                <span>Tokyo Modern Adventure</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 70%"></div>
+                                </div>
+                                <span class="count">70 bookings</span>
+                            </div>
+                            <div class="package-stat">
+                                <span>Bali Tropical Paradise</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 65%"></div>
+                                </div>
+                                <span class="count">65 bookings</span>
+                            </div>
+                            <div class="package-stat">
+                                <span>Maldives Luxury Retreat</span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 55%"></div>
+                                </div>
+                                <span class="count">55 bookings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bookings Tab -->
+            <div class="tab-content" id="bookings">
+                <div class="table-header">
+                    <h2>All Bookings</h2>
+                    <div class="table-actions">
+                        <button class="filter-btn"><i class="fas fa-filter"></i> Filter</button>
+                        <button class="export-btn"><i class="fas fa-download"></i> Export</button>
+                    </div>
+                </div>
+                <div class="table-responsive">
+                    <table class="data-table" id="bookingsTable">
+                        <thead>
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Customer Name</th>
+                                <th>Package</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Amount</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="bookingsTableBody">
+                            <tr class="empty-row">
+                                <td colspan="7">No bookings found</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Messages Tab -->
+            <div class="tab-content" id="contacts">
+                <div class="table-header">
+                    <h2>Contact Messages</h2>
+                </div>
+                <div class="messages-list" id="messagesList">
+                    <p class="empty-state">No messages yet</p>
+                </div>
+            </div>
+
+            <!-- Packages Tab -->
+            <div class="tab-content" id="packages">
+                <div class="table-header">
+                    <h2>Tour Packages</h2>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add Package</button>
+                </div>
+                <div class="packages-admin-grid" id="packagesAdminGrid">
+                    <div class="package-admin-card">
+                        <h3>Paris Romantic Escape</h3>
+                        <p>7 Days | 2-10 People</p>
+                        <p class="price">$2,499</p>
+                        <div class="package-actions">
+                            <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                            <button class="delete-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reports Tab -->
+            <div class="tab-content" id="reports">
+                <div class="reports-container">
+                    <h2>Reports & Analytics</h2>
+                    <div class="report-cards">
+                        <div class="report-card">
+                            <h3>Weekly Revenue Report</h3>
+                            <div class="report-chart" style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 8px; opacity: 0.8; display: flex; align-items: center; justify-content: center; color: white;">
+                                <span>Chart Placeholder</span>
+                            </div>
+                            <button class="download-report-btn"><i class="fas fa-download"></i> Download PDF</button>
+                        </div>
+
+                        <div class="report-card">
+                            <h3>Monthly Booking Trends</h3>
+                            <div class="report-chart" style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 8px; opacity: 0.8; display: flex; align-items: center; justify-content: center; color: white;">
+                                <span>Chart Placeholder</span>
+                            </div>
+                            <button class="download-report-btn"><i class="fas fa-download"></i> Download PDF</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Booking Details Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content large-modal">
+            <button class="modal-close-btn" onclick="closeBookingModal()"><i class="fas fa-times"></i></button>
+            <h2>Booking Details</h2>
+            <div id="bookingDetailsContent">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Message Details Modal -->
+    <div id="messageModal" class="modal">
+        <div class="modal-content large-modal">
+            <button class="modal-close-btn" onclick="closeMessageModal()"><i class="fas fa-times"></i></button>
+            <h2>Message Details</h2>
+            <div id="messageDetailsContent">
+                <!-- Content will be loaded here -->
+            </div>
+            <button onclick="deleteMessage()" class="delete-message-btn"><i class="fas fa-trash"></i> Delete Message</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
